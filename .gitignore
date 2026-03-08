@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+ENV/
+*.db
+alembic/versions/*
+!alembic/versions/.gitkeep
+.mypy_cache/
+.pytest_cache/
+htmlcov/
+*.egg-info/
+dist/
+build/
